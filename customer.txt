@@ -1,0 +1,3 @@
+#Customer.txt Contain details about the Shop customers
+Abi Chennai
+Ravi Madurai
